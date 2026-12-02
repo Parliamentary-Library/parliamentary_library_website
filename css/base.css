@@ -1376,24 +1376,24 @@ footer.site-footer {
   }
 }
 
-/* SMALLER DESKTOP VIEW, tested on 1024 x 600 */
+/* SMALLER DESKTOP VIEW, tested on 1024 x 600, and 1366 x 2161 */
 @media (min-width: 641px) and (max-width: 1366px) {
-   .site-header {
-    padding: 12px 16px 0;
-    gap: 8px 12px;
+  .site-header {
+    padding: 8px 16px 0;
+    gap: 0 12px;
   }
 
   .header-panel {
     display: contents;
   }
 
-    .header-left {
-    padding-bottom: 20px;
+  .header-left {
+    padding-bottom: 12px;
     gap: 12px;
   }
 
-   .site-header img {
-    max-height: 60px;
+  .site-header img {
+    max-height: 48px;
     padding-right: 0;
   }
 
@@ -1405,15 +1405,16 @@ footer.site-footer {
     font-size: 14px;
   }
 
-   .site-header .site-nav {
-    flex: 0 0 100%;
+  .site-header .site-nav {
+    flex: 0 1 auto;
+    margin-left: auto;
     justify-content: flex-end;
     padding-top: 0;
   }
-  
+    
   .site-header .site-nav :is(a, button) {
-    padding: 6px 8px;
-    font-size: 18px;
+    padding: 6px 6px;
+    font-size: 16px;
   }
 
   .sub-header {
