@@ -318,7 +318,7 @@ window.youthBudgetMetadata = {
     },
     {
       q: 'What alternatives are there?',
-      a: 'In the past, to offer an alternative, parties in opposition have presented their own budget around Budget Day.\n\nPrevious Alternative Budgets include:\n- “[Green Budget 2025](https://www.greens.org.nz/green_budget_2025)” *Green Party of Aotearoa* (14 May 2025).\n- “[ACT’s Alternative Budget: End the waste, fix the economy](https://www.act.org.nz/news/acts-alternative-budget-end-the-waste-fix-the-economy)” *ACT Party* (21 September 2023).'
+      a: 'In the past, to offer an alternative, parties in opposition have presented their own budget around Budget Day.\n\nPrevious Alternative Budgets include:\n- “[Green Budget 2025](https://assets.nationbuilder.com/beachheroes/pages/39988/attachments/original/1756800427/Budget_Print_MW_version_5-08-25_web.pdf?1756800427=)” *Green Party of Aotearoa* (14 May 2025).\n- “[ACT’s Alternative Budget: End the waste, fix the economy](https://www.act.org.nz/news/acts-alternative-budget-end-the-waste-fix-the-economy)” *ACT Party* (21 September 2023).'
     },
     {
       q: 'Why should I care?',
