@@ -74,7 +74,7 @@ PAGE LAYOUT
 
 .hero-banner {
   position: relative;
-  height: clamp(22rem, 42vw, 30rem);
+  height: clamp(38rem, 52vw, 30rem);
   overflow: hidden;
   margin-top: -2rem;
   margin-bottom: 1.5rem;
