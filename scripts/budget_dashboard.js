@@ -394,7 +394,8 @@ function openGlossaryTerm(termId) {
   function renderAppropriations(addressParams) {
     if (addressParams) readAppropriationAddressParams(addressParams);
     const state = appropriationsState;
-    selectOne('#ap-search').value = state.searchText;
+    const searchInputElement = selectOne('#ap-search');
+    if (document.activeElement !== searchInputElement) searchInputElement.value = state.searchText;
     DROPDOWN_FILTERS.forEach(([filterName, allLabel]) => {
       const availableValues = uniqueSortedValues(budgetCalculations.appropriations.filter(appropriation => appropriationMatchesFilters(appropriation, filterName)), filterName);
       fillSelectOptions(selectOne('#ap-' + filterName), allLabel, availableValues, state[filterName]);
@@ -439,7 +440,7 @@ function openGlossaryTerm(termId) {
       searchTimerId = setTimeout(() => { appropriationsState.searchText = event.target.value.trim(); applyFilterChange(); }, 250);
     });
     selectAll('#page-appropriations select[data-filter]').forEach(filterSelect => filterSelect.addEventListener('change', () => { appropriationsState[filterSelect.dataset.filter] = filterSelect.value; applyFilterChange(); }));
-    selectOne('#ap-reset').addEventListener('click', () => { readAppropriationAddressParams({}); writeAppropriationAddressParams(); renderAppropriations(); });
+    selectOne('#ap-reset').addEventListener('click', () => { readAppropriationAddressParams({}); selectOne('#ap-search').value = ''; writeAppropriationAddressParams(); renderAppropriations(); });
   }
 
 /*★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★
